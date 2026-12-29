@@ -1,6 +1,6 @@
 # VidiList – Fire TV Sticks
 
-**Privater Teststand 1.1.1.** Noch kein öffentlicher Download und kein Downloader-Code. Die Installation auf dem Fire TV Stick 4K der ersten Generation (2018, Fire OS 6.7.1.1) ist noch zu bestätigen.
+**Öffentliche Beta 1.1.1** · [Fire-TV-APK herunterladen](https://github.com/vibec0ding01/VidiList-FireTV/releases/download/v1.1.1-beta.1/VidiList-FireTV.apk). Die Installation auf dem Fire TV Stick 4K der ersten Generation (2018, Fire OS 6.7.1.1) ist noch zu bestätigen.
 
 | System | Technischer Stand |
 | --- | --- |
